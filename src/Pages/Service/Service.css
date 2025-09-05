@@ -1,0 +1,21 @@
+.Service {
+  padding: 20px;
+  width: 92%;
+  height: 130vh;
+  background-color: white;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  margin-left: 44px;
+  row-gap: 20px;
+  column-gap: 20px;
+  padding-left: 24px;
+}
+
+.Cardsdata-h1 {
+  font-size: 48px;
+  font-family: "Unbounded";
+  margin-bottom: -20px;
+  margin-top: 70px;
+  width: 100%;
+}

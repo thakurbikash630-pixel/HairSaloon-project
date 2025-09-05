@@ -3,6 +3,10 @@ import "../Navbar/Navbar.css";
 import title from "../../assets/title.png";
 import bg_haircut from "../../assets/bg_haircut.jpg";
 import Story from "../../Pages/OurStory/Story";
+import Service from "../../Pages/Service/Service";
+import Book from "../../component/BookSeat/Book";
+import Price from "../../Pages/PriceList/Price";
+import Contact from "../../Pages/Contact/Contact";
 
 const Navbar = () => {
   return (
@@ -18,7 +22,7 @@ const Navbar = () => {
             <li className="Story">OUR STORY</li>
             <li className="service">SERVICES</li>
             <li className="price">PRICE LIST</li>
-            <li className="contact">CONTACT</li>
+            <li className="contact1">CONTACT</li>
           </ul>
         </div>
       </div>
@@ -47,6 +51,10 @@ const Navbar = () => {
           </div>
         </div>
         <Story />
+        <Service />
+        <Book />
+        <Price />
+        <Contact />
       </div>
     </div>
   );

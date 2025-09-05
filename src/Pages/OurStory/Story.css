@@ -1,10 +1,313 @@
 .Story-1st {
-  height: 700px;
-  width: 1000px;
+  height: 571px;
+  width: 93%;
+  background-color: white;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 100px 50px;
+}
+
+.Story-h1 {
+  color: black;
+  font-size: 44px;
+  font-family: "Unbounded";
+  margin-bottom: 1.5rem;
 }
 
 .Story-heading {
-  color: black;
-  font-size: 46px;
+  margin-bottom: 67px;
+}
+
+.Story-p {
+  font-size: 20px;
+  font-family: sans-serif;
+  font-weight: 300;
+  color: #717275;
+  width: 1331px;
+  margin-bottom: 10px;
+}
+
+.Story-h2 {
+  color: #c12828;
+  margin-bottom: 3rem;
   font-family: "Unbounded";
+  font-size: 22px;
+  font-weight: 750;
+}
+
+.whole-2 {
+  position: relative;
+  height: 118vh;
+  width: 100%;
+  background-color: gray;
+  overflow: hidden;
+}
+
+.bg-img-2 {
+  background-image: url(../../assets/bg_img-2.jpg);
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  height: 118vh;
+  width: 100%;
+  position: absolute;
+}
+
+.bg-images {
+  padding-top: 20px;
+  height: 400px;
+  width: 1300px;
+  display: flex;
+  flex-direction: row;
+  gap: 50px;
+}
+
+.s-bg1 {
+  background-color: #d6a354;
+  width: 533px;
+  height: 250px;
+  border-radius: 30px;
+  position: relative;
+  transition: all 0.3s ease;
+}
+
+.s-bg1:hover {
+  background: linear-gradient(90deg, #fdbb2d 0%, #22c1c3 100%);
+  transform: scale(1.05);
+}
+
+.s-bg2 {
+  background-color: #d6a354;
+  width: 533px;
+  height: 250px;
+  border-radius: 30px;
+  position: relative;
+  transition: all 0.3s ease;
+}
+
+.s-bg2:hover {
+  background: linear-gradient(90deg, #fdbb2d 0%, #22c1c3 100%);
+  transform: scale(1.05);
+}
+
+.story-img-1st {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 20px;
+  transform: rotate(8deg);
+}
+
+.story-img-2nd {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 20px;
+  transform: rotate(8deg);
+}
+
+.line {
+  width: 1300px;
+  border-top: 0.5px solid #f7fbff;
+  margin-top: 30px;
+}
+
+.img-description1 {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  height: 35px;
+  width: 426px;
+  background-color: white;
+  position: absolute;
+  z-index: 6;
+  bottom: 2px;
+  margin: 8px 40px;
+  padding: 10px 17px 10px 20px;
+  border-radius: 30px;
+  transition: all 0.3s ease;
+}
+
+.img-description1:hover {
+  transform: translateY(-15px);
+}
+
+.name {
+  font-size: 26px;
+  color: #717275;
+  padding: 1px;
+}
+
+.img-icons {
+  display: flex;
+  align-items: center;
+  flex-direction: row;
+  list-style-type: none;
+  gap: 5px;
+}
+
+.fb1 {
+  background-color: #c12828;
+  color: white;
+  border-radius: 30px;
+  padding-top: 10px;
+  padding-bottom: 7px;
+  padding-left: 11px;
+  padding-right: 10px;
+}
+.ig1 {
+  background-color: #c12828;
+  color: white;
+  border-radius: 30px;
+  padding-top: 10px;
+  padding-bottom: 7px;
+  padding-left: 11px;
+  padding-right: 10px;
+}
+
+.whatsapp1 {
+  background-color: #c12828;
+  color: white;
+  border-radius: 30px;
+  padding-top: 10px;
+  padding-bottom: 7px;
+  padding-left: 11px;
+  padding-right: 10px;
+}
+/* image 2nd */
+
+.img-description2 {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  height: 35px;
+  width: 426px;
+  background-color: white;
+  position: absolute;
+  z-index: 6;
+  bottom: 2px;
+  margin: 8px 40px;
+  padding: 10px 17px 10px 20px;
+  border-radius: 30px;
+  transition: all 0.3s ease;
+}
+
+.img-description2:hover {
+  transform: translateY(-15px);
+}
+
+.name2 {
+  font-size: 26px;
+  color: #717275;
+  padding: 1px;
+}
+
+.img-icons2 {
+  display: flex;
+  align-items: center;
+  flex-direction: row;
+  list-style-type: none;
+  gap: 5px;
+}
+
+.fb2 {
+  background-color: #c12828;
+  color: white;
+  border-radius: 30px;
+  padding-top: 10px;
+  padding-bottom: 7px;
+  padding-left: 11px;
+  padding-right: 10px;
+}
+.ig2 {
+  background-color: #c12828;
+  color: white;
+  border-radius: 30px;
+  padding-top: 10px;
+  padding-bottom: 7px;
+  padding-left: 11px;
+  padding-right: 10px;
+}
+
+.whatsapp2 {
+  background-color: #c12828;
+  color: white;
+  border-radius: 30px;
+  padding-top: 10px;
+  padding-bottom: 7px;
+  padding-left: 11px;
+  padding-right: 10px;
+}
+
+/* hover */
+
+.whatsapp2:hover {
+  background-color: #d6a354;
+}
+
+.fb2:hover {
+  background-color: #d6a354;
+}
+
+.ig2:hover {
+  background-color: #d6a354;
+}
+
+.whatsapp1:hover {
+  background-color: #d6a354;
+}
+
+.fb1:hover {
+  background-color: #d6a354;
+}
+
+.ig1:hover {
+  background-color: #d6a354;
+}
+
+/*  3rd */
+
+.Story-heading-last {
+  font-size: 48px;
+  color: #c12828;
+}
+
+.Story-heading-2 {
+  position: relative;
+}
+
+.Story-2nd {
+  font-family: "Unbounded";
+  position: absolute;
+  bottom: -322px;
+  background-color: #71727500;
+  height: 371px;
+  font-family: "Unbounded";
+  margin-bottom: -100px;
+  line-height: 65px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-left: 350px;
+}
+
+.Story-2nd-p {
+  font-size: 20px;
+  color: white;
+}
+
+.Story-2nd-btn {
+  background-color: #d6a354;
+  width: 270px;
+  height: 44px;
+  font-size: 16px;
+  font-family: "Unbounded";
+  font-weight: 600;
+  border-radius: 30px;
+  border: #d6a354;
+}
+
+.Story-2nd-btn:hover {
+  background-color: #c12828;
 }

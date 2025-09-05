@@ -1,0 +1,193 @@
+.contact-whole {
+  height: 100vh;
+  width: 100%;
+  background-color: white;
+}
+
+.contact {
+  padding-left: 50px;
+  padding-top: 100px;
+  position: relative;
+  display: flex;
+  flex-direction: row;
+}
+.contact-info {
+  display: flex;
+  flex-direction: column;
+  font-family: "Unbounded";
+  line-height: 34px;
+}
+.contact-h1 {
+  font-size: 22px;
+  font-family: "Unbounded";
+  padding-bottom: 14px;
+  color: black;
+}
+
+.contact-p1 {
+  font-size: 20px;
+  color: #d6a354;
+}
+.contact-p2 {
+  font-size: 20px;
+  color: #d6a354;
+}
+
+.contact-info-icons {
+  border-radius: 4px;
+  color: white;
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+  width: 250px;
+  margin-top: 10px;
+}
+
+.icn1:hover {
+  background-color: #d6a354;
+}
+.icn2:hover {
+  background-color: #d6a354;
+}
+.icn3:hover {
+  background-color: #d6a354;
+}
+.icn4:hover {
+  background-color: #d6a354;
+}
+.icn5:hover {
+  background-color: #d6a354;
+}
+
+.icn1 {
+  padding: 9px;
+  font-size: 15px;
+  background-color: #c12828;
+  border-radius: 18px;
+}
+
+.icn2 {
+  padding: 9px;
+  font-size: 15px;
+  background-color: #c12828;
+  border-radius: 18px;
+}
+.icn3 {
+  padding: 9px;
+  font-size: 15px;
+  background-color: #c12828;
+  border-radius: 18px;
+}
+.icn4 {
+  padding: 9px;
+  font-size: 16px;
+  background-color: #c12828;
+  border-radius: 18px;
+}
+.icn5 {
+  padding: 9px;
+  font-size: 16px;
+  background-color: #c12828;
+  border-radius: 18px;
+}
+
+.contact-bg {
+  position: absolute;
+  height: 200px;
+  width: 540px;
+  background-color: #d6a354;
+  border-radius: 20px;
+  right: 80px;
+  top: 101px;
+  font-family: "Unbounded";
+}
+
+.contact-bg-img {
+  position: absolute;
+  height: 200px;
+  width: 540px;
+  background-color: #c12828;
+  border-radius: 20px;
+  transform: rotate(8deg);
+}
+
+.contact-h2a {
+  color: white;
+  padding-top: 20px;
+}
+
+.contact-time {
+  margin-top: -6px;
+  transform: rotate(352deg);
+  padding-left: 34px;
+  padding-top: 27px;
+}
+
+.contact-icn-shop {
+  font-size: 26px;
+  background-color: #d6a354;
+  padding: 10px;
+  border-radius: 22px;
+}
+
+.iframe {
+  border: 0px;
+  width: 90%;
+  height: 320px;
+  border-radius: 19px;
+  left: 77px;
+  position: absolute;
+}
+
+.maps {
+  height: 386px !important;
+  width: 100%;
+  background-color: white;
+  position: relative;
+  margin-top: 170px;
+}
+
+.contact-footer-list {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  font-family: "Unbounded";
+}
+
+.contact-footer {
+  padding-left: 82px;
+  font-family: "Unbounded";
+  padding-bottom: 24px;
+}
+
+.ft-ul1 {
+  width: 380px;
+  font-family: "Unbounded";
+  color: #717275;
+  font-size: 20px;
+  font-weight: 300;
+  list-style-type: none;
+}
+
+.contact-footerh1 {
+  font-size: 28px;
+  font-family: "Unbounded";
+  padding-bottom: 20px;
+}
+
+.ft-ulH {
+  font-size: 16px;
+  font-family: "Unbounded";
+  color: #c12828;
+  font-weight: 700;
+  list-style-type: none;
+  padding-bottom: 10px;
+}
+
+.last-p {
+  font-family: "Unbounded";
+  font-size: 14px;
+  color: #717275;
+  padding-top: 70px;
+  padding-bottom: 70px;
+}
